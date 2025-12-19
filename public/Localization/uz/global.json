@@ -1,0 +1,177 @@
+{
+  "Welcome to React": "Asosiy",
+  "Projects": "Loyihalar",
+  "Services": "Xizmatlar",
+  "About Us": "Biz Haqimizda",
+  "Contacts": "Kontaktlar",
+  "Gallery": "Galereya",
+  "Send Request": "Ariza yuborish",
+  "Telegram": "Telegram",
+  "Instagram": "Instagram",
+  "TikTok": "TikTok",
+  "Write to us": "Bizga bog‘lish",
+  "Project Example": "Biz bilan bog`laning",
+  "Fill out the form and we will contact you": "Formani to‘ldiring va biz siz bilan bog‘lanamiz",
+  "Get": "Yuborish",
+  "QuaterText": "Tugmani bosish orqali siz shaxsiy ma’lumotlaringizni qayta ishlashga rozilik berasiz va rozilasiz",
+  "FullText": " maxfiylik siyosati",
+  "Youtube": "YouTube",
+  "Berluc": "Berluc",
+  "TransformBerluc": "Berluc bilan makoningizni san’at darajaga aylantiring",
+  "Up": "Tepaga",
+  "Privacy Policy": "Maxfiylik siyosati",
+  "Social Networks:": "Ijtimoiy tarmoqlar:",
+  "Write to us:": "Bizga bog‘lish:",
+  "all_projects": "Barcha loyihalar",
+  "Loading": "Yuklanmoqda...",
+  "Error occurred": "Xatolik yuz berdi:",
+  "Gallery empty": "Galereya bo'sh",
+  "Image": "Rasm",
+  "full_design_project": "To'liq dizayn loyihasi",
+  "author_supervision": "Muallif nadzori",
+  "object_furnishing": "Ob'ektni jihozlash",
+  "design_project": "Dizayn loyihasi",
+  "design_project_desc": "To'liq dizayn loyihasi eskiz loyihasi va ish loyihasidan iborat",
+  "stages": "/ Bosqichlar",
+  "drawings": "/ Chizmalar",
+  "visualization_3d": "/ 3D vizualizatsiya",
+  "guarantees": "/ Kafolatlari",
+  "includes": "/ Kiradi",
+  "what_included": "/ Nima kiradi",
+  "completion_positions": "/ Jihozlash pozitsiyalari",
+  "Price": "Narxi so'rov bo'yicha",
+  "Description": "Tavsifi",
+  "Contact": "Bog'lanish",
+  "Address": "Manzil",
+  "Email": "Elektron pochta",
+  "All rights reserved": "Barcha huquqlar himoyalangan",
+  "Tashkent": "Toshkent",
+  "Social_links": "Ijtimoiy havola",
+  "About Us_title": "Haqimizda",
+  "Contact Us_title": "Biz bilan bog'lanish",
+  "Services_title": "Xizmatlar",
+  "Gallery_title": "Galereya",
+  "Projects_title": "Loyihalar",
+  "Team Park": "Team Park",
+  "Ceramic Vase": "Keramik idish",
+  "Moscow": "Toshkent",
+  "Phone": "Telefon",
+  "Social networks": "Ijtimoiy tarmoqlar:",
+  "our_projects": "Bizning Loyihalarimiz",
+  "projects_description": "Bizning barcha loyihalarimiz bilan tanishing",
+  "search_projects": "Loyihalarni qidirish...",
+  "filter": "Filtr",
+  "clear_filters": "Filtrlarni tozalash",
+  "categories": "Kategoriyalar",
+  "all_projects": "Barcha loyihalar",
+  "category": "kategoriyasi",
+  "projects": "loyiha",
+  "no_projects_found": "Loyihalar topilmadi",
+  "try_different_filters": "Boshqa filtrlarni sinab ko'ring",
+  "no_projects_available": "Hozircha loyihalar mavjud emas",
+  "view_details": "Batafsil ko'rish",
+  "Name": "Ism",
+  "Send Message": "Xabar yuborish",
+  "Your Message": "Xabaringiz",
+  "Please agree to the privacy policy": "Iltimos, maxfiylik siyosatiga rozi bo'ling",
+  "Please enter a valid phone number": "Iltimos, to'g'ri telefon raqamini kiriting",
+  "Form submitted successfully!": "Forma muvaffaqiyatli yuborildi!",
+  "Error submitting form. Please try again.": "Formani yuborishda xatolik. Iltimos, qayta urinib ko'ring.",
+  "Sending...": "Yuborilmoqda...",
+  "project_details": "Loyiha tafsilotlari",
+  "brand": "Brend",
+  "country": "Davlat",
+  "material": "Material",
+  "date": "Sana",
+  "contact_us": "Biz bilan bog'lanish",
+  "gallery": "Galereya",
+  "Error": "Xatolik",
+  "No data available": "Ma'lumotlar mavjud emas",
+  "No images available": "Rasmlar mavjud emas",
+  "Project": "Loyiha",
+  "about": {
+    "since": "2009-yildan beri",
+    "title": "Biz haqimizda",
+    "subtitle": "BERLUC — sifat, ishonch va innovatsiyalar uyg'unligi",
+
+    "experience": "Yillik tajriba",
+    "projects": "Loyihalar",
+    "satisfaction": "Mijoz mamnuniyati",
+
+    "historyLabel": "Kompaniya tarixi",
+    "historyTitle": "2009-yildan beri mebel san'atida",
+    "historyText": "BERLUC — mebel ishlab chiqarish va dizayn sohasida 15 yildan ortiq tajribaga ega bo'lgan etakchi kompaniya. Biz sifatni, aniqlikni va mijoz ishonchini asosiy qadriyat sifatida qabul qilamiz.",
+
+    "missionTitle": "Missiyamiz",
+    "missionText": "Innovatsion va barqaror mebel yechimlarini taklif qilish",
+
+    "valuesTitle": "Qadriyatlarimiz",
+    "valuesText": "Sifat, ishonch va mijoz mamnuniyati",
+
+    "accordion": {
+      "founder": {
+        "title": "Asoschi haqida",
+        "name": "Isroiljon Abdullayev",
+        "description": "Mebel va interyer dizayni sohasida 20 yillik tajribaga ega mutaxassis. Kompaniya 2009-yilda uning tashabbusi bilan tashkil etilgan.",
+        "tags": [
+          "Professional mutaxassis",
+          "Innovatsion yondashuv",
+          "Sifat ustasi"
+        ],
+        "points": [
+          "Sifatli materiallardan foydalanish",
+          "Zamonaviy texnologiyalar",
+          "Mijoz bilan ochiq hamkorlik",
+          "Barqaror rivojlanish"
+        ]
+      },
+
+      "capabilities": {
+        "title": "Bizning imkoniyatlarimiz",
+        "items": [
+          "Uy va ofis mebellari",
+          "Oshxona mebellari va shkaflar",
+          "Individual buyurtmalar",
+          "Zamonaviy va klassik dizayn",
+          "O'lchov, yetkazish va o'rnatish",
+          "Interyer loyihalash",
+          "Mebel ta'mirlash",
+          "Konsultatsiya xizmatlari"
+        ]
+      },
+
+      "whyUs": {
+        "title": "Nima uchun aynan biz?",
+        "items": [
+          "15+ yillik tajriba",
+          "Sifatli materiallar",
+          "Kafolatlangan mahsulotlar",
+          "Professional jamoa",
+          "Individual yondashuv",
+          "O'z vaqtida yetkazish"
+        ]
+      },
+
+      "contact": {
+        "title": "Biz bilan bog'laning",
+        "text": "Agar siz sifat, dizayn va ishonchni birlashtirgan mebel izlayotgan bo'lsangiz, BERLUC siz uchun to'g'ri tanlov.",
+        "contactInfo": "Aloqa ma'lumotlari",
+        "workTime": "Ish vaqti",
+        "city": "Toshkent shahri",
+        "days": {
+          "weekday": "Dushanba - Juma",
+          "saturday": "Shanba",
+          "sunday": "Yakshanba",
+          "holiday": "Dam olish kuni"
+        }
+      }
+    },
+
+    "cta": {
+      "title": "Hali ham savollaringiz bormi?",
+      "text": "Bizning mutaxassislarimiz sizga batafsil konsultatsiya berishga va barcha savollaringizga javob berishga tayyor.",
+      "button": "Hoziroq bog'laning"
+    }
+  },
+  "manzill": "K. Abdunabiyeva 10-tor ko'chasi, 107"
+}

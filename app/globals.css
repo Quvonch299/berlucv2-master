@@ -1,0 +1,557 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+button,
+svg {
+  cursor: pointer;
+}
+
+input {
+  outline: none;
+}
+
+.custom-gap {
+  gap: 40px;
+}
+
+@media (max-width: 1600px) {
+  .custom-gap {
+    gap: 20px;
+  }
+}
+
+
+/* Asosiy container */
+.berlucContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  background: linear-gradient(135deg, #f8f5f0 0%, #f0ebe3 100%);
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(139, 107, 70, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.berlucContainer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #8b6b46 0%, #d4a762 50%, #8b6b46 100%);
+}
+
+/* Logo styling */
+.berlucLogo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logoText {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #5d432c;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(93, 67, 44, 0.2);
+  margin-bottom: 8px;
+  font-family: 'Georgia', serif;
+}
+
+.logoSubtitle {
+  font-size: 1.2rem;
+  color: #8b6b46;
+  letter-spacing: 2px;
+  font-weight: 500;
+}
+
+/* Furniture loader animation */
+.furnitureLoader {
+  position: relative;
+  width: 200px;
+  height: 120px;
+  margin: 30px 0;
+}
+
+.woodPiece {
+  position: absolute;
+  background-color: #8b6b46;
+  border-radius: 4px;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+  box-shadow: 0 3px 6px rgba(139, 107, 70, 0.3);
+}
+
+.woodPiece:nth-child(1) {
+  width: 80px;
+  height: 20px;
+  top: 20px;
+  left: 10px;
+  animation-name: woodSlide1;
+}
+
+.woodPiece:nth-child(2) {
+  width: 60px;
+  height: 20px;
+  top: 50px;
+  left: 30px;
+  animation-name: woodSlide2;
+  animation-delay: 0.3s;
+}
+
+.woodPiece:nth-child(3) {
+  width: 100px;
+  height: 20px;
+  top: 80px;
+  left: 50px;
+  animation-name: woodSlide3;
+  animation-delay: 0.6s;
+}
+
+@keyframes woodSlide1 {
+
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateX(40px) rotate(5deg);
+  }
+}
+
+@keyframes woodSlide2 {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-20px) rotate(-5deg);
+  }
+}
+
+@keyframes woodSlide3 {
+
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateX(-30px) rotate(3deg);
+  }
+}
+
+/* Tool animations */
+.saw {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 30px;
+  right: 20px;
+  background-color: #333;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+  animation: sawRotate 3s infinite linear;
+  transform-origin: 50% 80%;
+}
+
+.hammer {
+  position: absolute;
+  width: 50px;
+  height: 20px;
+  background-color: #555;
+  top: 70px;
+  right: 40px;
+  border-radius: 4px;
+  animation: hammerHit 2s infinite ease-in-out;
+}
+
+.hammer::after {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-color: #777;
+  border-radius: 50%;
+  top: -15px;
+  left: 10px;
+}
+
+@keyframes sawRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hammerHit {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-30deg);
+  }
+
+  50% {
+    transform: rotate(0deg);
+  }
+}
+
+/* Progress section */
+.stageInfo {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 30px;
+}
+
+.stageText {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #5d432c;
+  margin-bottom: 15px;
+  font-weight: 600;
+  min-height: 24px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 12px;
+  background-color: #e6d9c8;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #8b6b46 0%, #d4a762 100%);
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.progressPercent {
+  text-align: center;
+  font-size: 1rem;
+  color: #8b6b46;
+  font-weight: 700;
+}
+
+/* Simple loader */
+.simpleContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  background-color: #f8f5f0;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.simpleLogo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logoLetter {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #8b6b46 0%, #5d432c 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  border-radius: 8px;
+  animation: letterPulse 1.5s infinite alternate;
+  box-shadow: 0 4px 8px rgba(139, 107, 70, 0.3);
+}
+
+.logoLetter:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.logoLetter:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.logoLetter:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.logoLetter:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.logoLetter:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+.logoLetter:nth-child(6) {
+  animation-delay: 0.5s;
+}
+
+@keyframes letterPulse {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+
+  100% {
+    transform: translateY(-10px) scale(1.1);
+  }
+}
+
+.simpleSubtitle {
+  font-size: 1.1rem;
+  color: #8b6b46;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Creative loader */
+.creativeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  background: linear-gradient(135deg, #5d432c 0%, #8b6b46 100%);
+  border-radius: 16px;
+  padding: 40px 30px;
+  color: #f8f5f0;
+}
+
+.creativeTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.furnitureAssembly {
+  position: relative;
+  width: 180px;
+  height: 120px;
+  margin: 30px 0;
+}
+
+.tableTop {
+  position: absolute;
+  width: 140px;
+  height: 20px;
+  background-color: #d4a762;
+  top: 30px;
+  left: 20px;
+  border-radius: 4px;
+  animation: tableAssemble 3s infinite ease-in-out;
+}
+
+.tableLeg {
+  position: absolute;
+  width: 12px;
+  height: 60px;
+  background-color: #8b6b46;
+  border-radius: 2px;
+  animation: legAssemble 3s infinite ease-in-out;
+}
+
+.tableLeg:nth-child(2) {
+  top: 50px;
+  left: 30px;
+  animation-delay: 0.2s;
+}
+
+.tableLeg:nth-child(3) {
+  top: 50px;
+  right: 30px;
+  animation-delay: 0.4s;
+}
+
+.tableLeg:nth-child(4) {
+  top: 50px;
+  left: 70px;
+  animation-delay: 0.6s;
+}
+
+.tableLeg:nth-child(5) {
+  top: 50px;
+  right: 70px;
+  animation-delay: 0.8s;
+}
+
+.screw {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #333;
+  border-radius: 50%;
+  animation: screwRotate 2s infinite linear;
+}
+
+.screw:nth-child(6) {
+  top: 35px;
+  left: 40px;
+}
+
+.screw:nth-child(7) {
+  top: 35px;
+  right: 40px;
+}
+
+@keyframes tableAssemble {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes legAssemble {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes screwRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.creativeText {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.creativeText span {
+  animation: textFade 3s infinite ease-in-out;
+}
+
+.creativeText span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.creativeText span:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.creativeText span:nth-child(3) {
+  animation-delay: 2s;
+}
+
+.creativeText span:nth-child(4) {
+  animation-delay: 3s;
+}
+
+.creativeText span:nth-child(5) {
+  animation-delay: 4s;
+}
+
+@keyframes textFade {
+
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .logoText {
+    font-size: 2.5rem;
+  }
+
+  .creativeTitle {
+    font-size: 2rem;
+  }
+
+  .furnitureLoader {
+    width: 160px;
+    height: 100px;
+  }
+
+  .woodPiece:nth-child(1) {
+    width: 60px;
+  }
+
+  .woodPiece:nth-child(2) {
+    width: 50px;
+  }
+
+  .woodPiece:nth-child(3) {
+    width: 80px;
+  }
+}
+
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
